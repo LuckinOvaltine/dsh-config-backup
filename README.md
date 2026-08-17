@@ -1,7 +1,7 @@
 # dsh-config-backup
 
 A [DeepSeek Harness](https://deepseek-harness.github.io/deepseek-harness/) bundle plugin that backs up and restores the portable configuration surface as a single JSON manifest: agent presets, skills, instructions, settings, profiles, credentials, and installed plugins.
-
+> 项目还在建设初期，欢迎各位有需求的小伙伴和大神试用反馈，后续将逐步完善更新🫡🫡🫡
 ## Features
 
 - **Inventory & export** — snapshot the portable config surface into one JSON bundle, downloadable from the Web UI.
