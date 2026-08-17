@@ -10,6 +10,9 @@ A [DeepSeek Harness](https://deepseek-harness.github.io/deepseek-harness/) bundl
 - **Plugin portability** — installed plugins are classified as `reinstall` (npm/git, restored automatically) or `manual` (local `link:`, needs source migration), with export reminders and import guidance.
 - **Credential safety** — `.credentials.yaml` is redacted by default (keys only); plaintext embedding is an explicit opt-in.
 
+<img width="892" height="697" alt="image" src="https://github.com/user-attachments/assets/6025df88-3326-4a5c-91a3-fc580dcac061" />
+<img width="892" height="885" alt="image" src="https://github.com/user-attachments/assets/572abce6-0718-40be-86ca-fa4652787a51" />
+
 ## Install
 
 ```sh
