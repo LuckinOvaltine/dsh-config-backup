@@ -1,0 +1,6 @@
+# dsh-config-backup bundle patch: inserts its host-half plugin row into the
+# web profile roster. Host-only: registers the export_config / import_config
+# tools and their slash commands.
+- insert:
+    - id: config-backup
+      name: 'dsh-config-backup'

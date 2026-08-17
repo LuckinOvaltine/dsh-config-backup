@@ -1,0 +1,11 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output (rebuilt by `prepack` / `pnpm build`)
+lib/
+
+# misc
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
