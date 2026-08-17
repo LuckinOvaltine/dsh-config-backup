@@ -9,3 +9,6 @@ lib/
 *.tsbuildinfo
 .DS_Store
 npm-debug.log*
+
+# local release guide (personal, not for git)
+RELEASE.md
